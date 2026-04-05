@@ -1,0 +1,78 @@
+/*
+    On va déclarer les variables css pour les couleurs et les polices
+*/
+:root{
+      /* ── Couleurs ── */
+    --bg: #0c0c0c;
+    --surface: #141414;
+    --surface2: #1c1c1c;
+    --border: #2a2a2a;
+    --orange: #ff5c1a;
+    --orange-dim: rgba(255, 92, 26, 0.12);   /* orange transparent à 12% */
+    --orange-glow: rgba(255, 92, 26, 0.4);
+    --text: #f0ede8;
+    --muted: #7a7570;
+
+    /* ── Typographie ── */
+    --font-title: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+/*
+    STYLE GLOBALE
+*/
+*, *::after,*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: var(--font-title);
+}
+
+p{
+    font-family: var(--font-body);
+}
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+}
+
+a {
+    text-decoration-line: none;
+    text-emphasis: none;
+}
+
+a:hover{
+    color: var(--orange);
+}
+
+/*
+    NAVBAR
+*/
+.navbar{
+    display: flex;
+    margin: 20px;
+    background-color: var(--border);
+    border-radius: 100px;
+    max-height: 450px;
+    max-width: 200px;
+}
+
+.the-logo{
+    
+}
+
+.symb-logo{
+    background-color: var(--orange);
+    border-radius: 100%;
+    border-style: groove;
+    border-color: var(--orange-dim);
+    padding-top: 2px;
+    padding-right: 9px;
+    padding-left: 9px;
+    padding-bottom: 2px;
+}

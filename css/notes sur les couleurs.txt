@@ -1,0 +1,7 @@
+
+Fond principal	#0c0c0c — noir très sombre
+Surface des cartes	#141414 — noir légèrement plus clair
+Accent principal	#ff5c1a — orange vif
+Texte principal	#f0ede8 — blanc cassé chaud
+Texte secondaire	#7a7570 — gris chaud discret
+Bordures	#2a2a2a — gris très sombre
